@@ -9,11 +9,11 @@ Permite registrar usuarios, iniciar sesión, crear, editar y eliminar tareas, ad
 
 1. Clona este repositorio:
    ```bash
-   git clone <URL_DEL_REPO>
+   git clone git@github.com:valeriatorrealba/FinalModuloCinco.git
    ```
 2. Abre la carpeta del proyecto:
    ```bash
-   cd nombre-del-proyecto
+   cd EVALFINAL
    ```
 3. Abre el archivo `index.html` en tu navegador (puedes usar Live Server de VSCode para mayor comodidad).
 
